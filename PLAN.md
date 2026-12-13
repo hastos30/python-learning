@@ -68,7 +68,7 @@ Django + Django REST Framework, Docker, CI и собственный проек�
   ставим — сделаем руками в 0.2), интерпретатор из `.venv`, запуск скрипта,
   Run-конфигурация, полезные настройки (PEP 8-инспекции, длина строки).
   Первый `module_00_setup/hello.py`. → 4.2
-- [ ] **0.2 Репозиторий** — `git config` (имя, почта, ветка по умолчанию
+- [x] **0.2 Репозиторий** — `git config` (имя, почта, ветка по умолчанию
   `main`), `git init`, структура папок, `.gitignore` пишем сами строчка за
   строчкой, кладём в корень README / PLAN / PROGRESS / GLOSSARY, правила
   коммитов (Conventional Commits), `git status` / `git diff` / `git log`
