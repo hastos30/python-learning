@@ -21,7 +21,7 @@
 ## Стек
 
 - Python 3.14
-- PyCharm
+- VS Code (расширения Python, Pylance, Ruff)
 - Git + GitHub
 - По ходу обучения: pytest, ruff, SQLite
 - В `bookstore`: Django, Django REST Framework, PostgreSQL, Docker,
@@ -75,7 +75,8 @@ python module_01_basics/lesson_01_how_python_runs/lecture.py
 deactivate                     # выключить окружение
 ```
 
-Или кнопкой ▶ **Run** в PyCharm — он сам использует `.venv`.
+Или кнопкой ▶ **Run Python File** в VS Code — он использует интерпретатор
+из `.venv`, выбранный через «Python: Select Interpreter».
 
 ---
 
