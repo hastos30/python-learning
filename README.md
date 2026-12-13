@@ -79,6 +79,27 @@ deactivate                     # выключить окружение
 из `.venv`, выбранный через «Python: Select Interpreter».
 
 ---
+## Первый запуск после клонирования
+
+```bash
+# Клонируем репозиторий на компьютер и переходим в папку проекта
+cd ~
+mkdir -p projects/
+cd projects/
+git clone git@github.com:hastos30/python-learning.git
+cd python-learning
+
+# Создаём виртуальное окружение (изолированную среду для проекта)
+python3 -m venv .venv
+
+# Активируем окружение (для Linux/macOS; на виндовс: .venv\Scripts\activate)
+source .venv/bin/activate
+
+# Запускаем текстовый скрипт проверки настройки
+python3 module_00_setup/hello.py
+
+```
+---
 
 ## Правила коммитов
 
