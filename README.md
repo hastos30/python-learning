@@ -20,7 +20,7 @@
 
 ## Стек
 
-- Python 3.12+ (точную версию проверяем в уроке 0.1)
+- Python 3.14
 - PyCharm
 - Git + GitHub
 - По ходу обучения: pytest, ruff, SQLite
