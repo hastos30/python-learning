@@ -3,7 +3,7 @@ BOOKS_PER_PAGE = 20
 total_books = int(input("Enter total number of books: "))
 page = int(input("Enter page number: "))
 
-total_page = (total_books - 1)
+total_page = (total_books - 1) // BOOKS_PER_PAGE
 
 first_book = (page - 1) * BOOKS_PER_PAGE + 1
 
