@@ -9,5 +9,5 @@ minutes = total_minutes % 60
 print(
     f"{input_page} pages, {input_speed} p/h ->",
     f"{round(total_hours, 1)} h,",
-    f"as well as {hours} h {minutes} min"
-    )
+    f"as well as {hours} h {minutes} min",
+)

@@ -8,7 +8,7 @@ print(7 + 2)
 print(7 - 2)
 print(7 * 2)
 
-# === Обычное деление / ВСЕГДА дает float, даже если делиться нацело
+# Обычное деление / ВСЕГДА дает float, даже если делится нацело
 print(7 / 2)
 print(8 / 2)
 
@@ -26,7 +26,7 @@ print(11 % 2)
 movie_minutes = 135
 print(movie_minutes // 60, "h", movie_minutes % 60, "min")
 
-# Степень: ** с простыми опрандами пишем слитно, так форматирует ruff
+# Степень: ** с простыми операндами пишем слитно, так форматирует ruff
 print(2**10)
 print(9**0.5)
 
@@ -45,9 +45,9 @@ print((-2) ** 2)
 print(2**3**2)
 
 book_price = 15
-book_cout = 3
+book_count = 3
 delivery_price = 5
-order_total = book_price * book_cout + delivery_price
+order_total = book_price * book_count + delivery_price
 print(order_total)
 
 # === Часть 2. Составное присваивание и приведение типов ===
