@@ -4,8 +4,8 @@
 **Junior Python Backend Developer**. Здесь живёт код уроков, заданий и
 мини-проектов, а также план и прогресс обучения.
 
-Учебный веб-проект — интернет-магазин книг — живёт в отдельном
-репозитории `bookstore` (появится в уроке 8.1).
+Учебный веб-проект — сервис онлайн-записи в барбершоп — живёт в
+отдельном репозитории `barbershop` (появится в уроке 8.1).
 
 ---
 
@@ -24,7 +24,7 @@
 - VS Code (расширения Python, Pylance, Ruff)
 - Git + GitHub
 - По ходу обучения: pytest, ruff, SQLite
-- В `bookstore`: Django, Django REST Framework, PostgreSQL, Docker,
+- В `barbershop`: Django, Django REST Framework, PostgreSQL, Docker,
   GitHub Actions
 
 ---
@@ -47,7 +47,7 @@ python-learning/
 │   │   ├── task_1.py
 │   │   ├── task_2.py
 │   │   └── task_3.py
-│   ├── lesson_02_numbers/
+│   ├── lesson_02_operators/
 │   ├── ...
 │   └── mini_project_todo/
 ├── module_02_structure/
@@ -56,7 +56,8 @@ python-learning/
 ├── module_05_internals/
 ├── module_06_databases/
 ├── module_07_web/
-└── module_12_final/              # 12.1, 12.5–12.7; модули 8–11 — в bookstore
+├── module_12_final/              # 12.1, 12.5–12.7; модули 8–11 — в barbershop
+└── algorithms/                   # задачи на алгоритмы, с модуля 2
 ```
 
 **Правила имён:**
@@ -65,6 +66,8 @@ python-learning/
 - модуль — `module_NN_topic`, урок — `lesson_NN_topic`, где `NN` — номер
   урока внутри модуля (`01`, `02`, …);
 - мини-проект — `mini_project_<name>/`;
+- задача на алгоритмы — `algorithms/<task_name>.py`, например
+  `algorithms/two_sum.py`;
 - отдельных README и отчётов по урокам не создаём.
 
 ## Как запускать код
@@ -119,9 +122,10 @@ python3 module_00_setup/hello.py
 | `docs`     | README, PLAN, PROGRESS, GLOSSARY                                |
 | `chore`    | служебное: `.gitignore`, настройки, зависимости                 |
 
-**scope** — номер урока (`1.3`) или имя мини-проекта (`todo`). Для
-изменений, которые не относятся к конкретному уроку, scope опускаем.
-В `bookstore` scope — имя Django-приложения: `feat(catalog): ...`.
+**scope** — номер урока (`1.3`), имя мини-проекта (`todo`) или `algo`
+для задач на алгоритмы. Для изменений, которые не относятся к
+конкретному уроку, scope опускаем. В `barbershop` scope — имя
+Django-приложения: `feat(booking): ...`.
 
 **Правила:**
 
@@ -146,6 +150,7 @@ feat(1.3): solve task 2 - word counter
 fix(1.3): handle empty input in task 1
 refactor(todo): extract menu rendering into a function
 test(4.3): add tests for discount calculation
+feat(algo): solve two sum
 docs: update progress after lesson 1.3
 ```
 
@@ -167,7 +172,8 @@ Push — как минимум перед просьбой о ревью и в �
 | Модули 0–1      | прямо в `main`                                                 |
 | С урока 2.1     | ветка на урок `lesson/<X.Y>-<topic>`, в конце — merge в `main` |
 | С урока 4.1     | то же, но через Pull Request на GitHub                         |
-| `bookstore`     | `feature/<name>`, `fix/<name>`, PR с `Closes #<issue>`         |
+| `algorithms/`   | до 4.1 — прямо в `main`, с 4.1 — ветка `algo/<name>` и PR      |
+| `barbershop`    | `feature/<name>`, `fix/<name>`, PR с `Closes #<issue>`         |
 
 Пример имени ветки: `lesson/2.4-files`.
 
