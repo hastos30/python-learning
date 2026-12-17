@@ -102,7 +102,7 @@ Django + Django REST Framework, Docker, CI и собственный проек�
   экранирование, `len()`, индексы и срезы (slicing), методы `strip`,
   `lower` / `upper`, `replace`, `startswith`, `find`, `isdigit`, оператор
   `in`; неизменяемость (immutability) — первый взгляд. → 1.6, 5.1
-- [ ] **1.4 Условия** — `if` / `elif` / `else`, сравнения и цепочки
+- [x] **1.4 Условия** — `if` / `elif` / `else`, сравнения и цепочки
   сравнений, `and` / `or` / `not`, truthy и falsy значения, ранний выход
   вместо глубокой вложенности, условное выражение (`x if cond else y`),
   `match` / `case` в простой форме — выбор из вариантов.
